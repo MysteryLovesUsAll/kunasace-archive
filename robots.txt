@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mysterylovesusall.github.io/kunasace-archive/sitemap.xml
